@@ -1,0 +1,84 @@
+{
+  "updatedAt": "2026-12-09 00:50",
+  "liveBadge": "12.09",
+  "assistantName": "비서",
+  "bubbleText": "오늘 예정 4건, 최근 3일 발행 12건 정리했어요!",
+  "summary": {
+    "activeChannels": "4채널",
+    "publishedCount": "12건",
+    "scheduledToday": "4건",
+    "notes": "정상 가동"
+  },
+  "channels": [
+    {
+      "id": "threads",
+      "icon": "🧵",
+      "name": "스레드",
+      "handle": "@sirumori",
+      "badge": "오늘 20:00",
+      "theme": "plum",
+      "ruleSummary": "하루 1편 · 답글 5건 · 본문 링크 금지",
+      "items": [
+        { "status": "발행", "title": "겨울에 제일 하기 싫은 집안일 1~4", "meta": "12/08 20:08 · 참여형", "url": "https://www.threads.com/@sirumori/post/Dgr3GUpkVxS" },
+        { "status": "발행", "title": "비 오는 날 아침 · 시루 밥그릇", "meta": "12/08 08:10 · 시루 사진", "url": "https://www.threads.com/@sirumori/post/Dgqk-GQk4Fl" },
+        { "status": "발행", "title": "고양이 털·정전기 집사 루틴 4가지", "meta": "12/07 20:23 · 정보 장문", "url": "https://www.threads.com/@sirumori/post/DgpT-wfke6X" }
+      ],
+      "nextAction": "오늘 20:00 신규 1편 (19:46 사전 준비) · 12:00/21:30 댓글 확인"
+    },
+    {
+      "id": "instagram",
+      "icon": "📸",
+      "name": "인스타그램",
+      "handle": "@sirumori.log",
+      "badge": "릴스 1편",
+      "theme": "rose",
+      "ruleSummary": "AI 라벨 필수 · 해시태그 5~8개",
+      "items": [
+        { "status": "제작", "title": "시루·모리 산타 듀엣 10초 릴스", "meta": "12/08 완성 · 폰 앱 업로드" },
+        { "status": "완료", "title": "빵시루·빵모리 프로필 일러스트 v2", "meta": "12/08 비율 보정 확정" },
+        { "status": "대기", "title": "수익형 2단계 · 집사/살림템 릴스", "meta": "멀티링크 · 토스/쇼핑커넥트" }
+      ],
+      "nextAction": "주 3~5회 목표 · 첫 릴스 반응 확인 후 살림템 릴스 진행"
+    },
+    {
+      "id": "naver_blog",
+      "icon": "📝",
+      "name": "네이버 블로그",
+      "handle": "쇼핑의파트너",
+      "badge": "오늘 09:00",
+      "theme": "sage",
+      "ruleSummary": "월·수·금 09시 · 사진 3장+ · 대량수정 금지",
+      "items": [
+        { "status": "발행", "title": "겨울 난방비 줄이는 4가지 기준", "meta": "12/07 09:26 · 정보 글", "url": "https://blog.naver.com/kurenai8597/224506814042" },
+        { "status": "발행", "title": "마이프랜드 4.5L 가열식 가습기 리뷰", "meta": "12/06 07:38 · 브랜드커넥트", "url": "https://blog.naver.com/kurenai8597/224505705385" },
+        { "status": "예정", "title": "수요일 정기 초안 (09:00)", "meta": "초안 확인 후 승인 발행" }
+      ],
+      "nextAction": "오늘 09:00 수요일 초안 작성 · 애드포스트 재검수 2027-01-02"
+    },
+    {
+      "id": "shorts_affiliate",
+      "icon": "🎬",
+      "name": "쇼츠 · 제휴",
+      "handle": "유튜브 · 쇼핑커넥트",
+      "badge": "준비 중",
+      "theme": "amber",
+      "ruleSummary": "AI 고지 · 대가 표시 · 가격 확인일 표기",
+      "items": [
+        { "status": "대기", "title": "시루콩 키즈 AI 숏츠 10초 확장", "meta": "PixVerse / HappyWan 검토" },
+        { "status": "발행", "title": "토스 쉐어링크 첫 테스트 (캡슐세제)", "meta": "12/07 스레드 연계 완료" },
+        { "status": "대기", "title": "블로그 제휴 후보 2종 링크 발급", "meta": "한일 탄소매트 · 이브제로 샤워기" }
+      ],
+      "nextAction": "유튜브 유료 플랜/테스트 결정 · 쿠팡 파트너스 링크는 보류 유지"
+    }
+  ],
+  "schedule": [
+    { "time": "05:33", "title": "아침 브리핑", "channel": "전체", "status": "예정" },
+    { "time": "09:00", "title": "네이버 블로그 수요일 초안", "channel": "네이버 블로그", "status": "예정" },
+    { "time": "09:30", "title": "설문 4곳 출석체크 · 새 설문 확인", "channel": "생활 루틴", "status": "예정" },
+    { "time": "11:00", "title": "공공기관·대기업 경품 응모", "channel": "경품 루틴", "status": "예정" },
+    { "time": "12:00", "title": "스레드 정오 새 댓글 초안", "channel": "스레드", "status": "예정" },
+    { "time": "20:00", "title": "스레드 하루 1편 포스팅 (19:46 준비)", "channel": "스레드", "status": "예정" },
+    { "time": "20:30", "title": "비서실 현황판 자동 업데이트 푸시", "channel": "대시보드", "status": "예정" },
+    { "time": "21:30", "title": "스레드 밤 새 댓글 초안", "channel": "스레드", "status": "예정" }
+  ]
+}

@@ -2,333 +2,652 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>시루모리 · 채널 운영 & 안전규칙 현황판</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#f5f1e8" />
+  <title>Sirumori Office · ㅂ 비서실</title>
   <style>
     :root {
-      --bg: #f5f7fa;
-      --surface: #ffffff;
-      --surface-2: #eef2f6;
-      --text: #18202c;
-      --muted: #5e6a7c;
-      --border: #dde3ec;
-      --accent: #2563eb;
-      --accent-soft: #e8f0fe;
-      --ok: #15803d;
-      --ok-soft: #dcfce7;
-      --warn: #b45309;
-      --warn-soft: #fef3c7;
+      --bg: #f4efe6;
+      --surface: #fffdf9;
+      --surface-soft: #faf6ee;
+      --border: #e6dfd1;
+      --text: #22201d;
+      --muted: #787166;
+      --blue: #2f7df6;
+      --green: #388e5c;
+      --plum: #9d536c;
+      --rose: #c75b7a;
+      --sky: #4d88c4;
+      --sage: #5c8a68;
+      --amber: #b28246;
+      --shadow: 0 6px 20px rgba(45, 38, 25, 0.06);
+      --radius: 18px;
     }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f141b;
-        --surface: #171e29;
-        --surface-2: #212a38;
-        --text: #eef2f8;
-        --muted: #98a4b7;
-        --border: #2c3748;
-        --accent: #60a5fa;
-        --accent-soft: #1d2f4d;
-        --ok: #4ade80;
-        --ok-soft: #143321;
-        --warn: #fbbf24;
-        --warn-soft: #3a2b10;
-      }
-    }
-    * { box-sizing: border-box; }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
-      padding: 20px 16px 48px;
+      line-height: 1.45;
+      padding-bottom: 84px;
     }
-    .wrap { max-width: 1120px; margin: 0 auto; }
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 12px;
-      flex-wrap: wrap;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 20px;
+    .app {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 14px 14px 20px;
     }
-    h1 { margin: 0; font-size: 1.55rem; letter-spacing: -0.02em; }
-    .sub { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
-    .badge-ref {
-      font-size: 0.78rem;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: var(--surface-2);
-      color: var(--muted);
-      border: 1px solid var(--border);
-    }
-    .summary {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-      gap: 12px;
-      margin-bottom: 22px;
-    }
-    .kpi {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
-    }
-    .kpi .num { font-size: 1.45rem; font-weight: 700; color: var(--accent); }
-    .kpi .lbl { font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-      gap: 16px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .card-head {
+    /* Top Bar */
+    .topbar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 8px;
+      margin-bottom: 12px;
+      padding: 2px 2px;
     }
-    .card-title { font-size: 1.08rem; font-weight: 700; margin: 0; }
-    .handle {
-      font-size: 0.8rem;
-      padding: 3px 9px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-weight: 600;
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-weight: 800;
+      font-size: 18px;
+      letter-spacing: -0.02em;
     }
-    .limit-box {
-      background: var(--surface-2);
+    .brand-icon {
+      width: 30px;
+      height: 30px;
       border-radius: 10px;
-      padding: 10px 12px;
-      font-size: 0.85rem;
+      background: linear-gradient(135deg, #4b96ff, #2563eb);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 15px;
+      font-weight: 900;
+      box-shadow: 0 3px 8px rgba(37, 99, 235, 0.28);
     }
-    .limit-box strong { display: block; margin-bottom: 2px; font-size: 0.82rem; color: var(--muted); }
-    .rules {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .rules li {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-      font-size: 0.88rem;
-    }
-    .rules input[type="checkbox"] {
-      margin-top: 4px;
-      width: 16px;
-      height: 16px;
-      accent-color: var(--accent);
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-    .tag-req {
-      font-size: 0.72rem;
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 11px;
       font-weight: 700;
-      padding: 1px 6px;
-      border-radius: 5px;
-      background: var(--warn-soft);
-      color: var(--warn);
-      margin-right: 4px;
-    }
-    .tag-rec {
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 1px 6px;
-      border-radius: 5px;
-      background: var(--ok-soft);
-      color: var(--ok);
-      margin-right: 4px;
-    }
-    .verify {
-      margin-top: auto;
-      padding-top: 10px;
-      border-top: 1px dashed var(--border);
-      font-size: 0.82rem;
       color: var(--muted);
     }
-    .reset-btn {
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
+    }
+
+    /* Banner */
+    .hero-card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #eadfc9;
+      box-shadow: var(--shadow);
+      margin-bottom: 12px;
+      aspect-ratio: 16 / 9.2;
+    }
+    .hero-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 48%;
+      display: block;
+    }
+    .speech-bubble {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      max-width: 68%;
+      background: rgba(255, 253, 249, 0.94);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.8);
+      border-radius: 14px;
+      padding: 9px 12px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+    }
+    .speech-name {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--blue);
+      margin-bottom: 2px;
+    }
+    .speech-text {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
+
+    /* 4 Summary Tiles */
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .sum-tile {
       background: var(--surface);
       border: 1px solid var(--border);
-      color: var(--text);
-      padding: 6px 12px;
-      border-radius: 8px;
-      font-size: 0.82rem;
+      border-radius: 14px;
+      padding: 10px 6px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(45, 38, 25, 0.03);
+    }
+    .sum-val {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .sum-val.green { color: var(--green); }
+    .sum-val.blue { color: var(--blue); }
+    .sum-val.amber { color: var(--amber); }
+    .sum-lbl {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 2px;
       font-weight: 600;
+    }
+
+    /* 2x2 Channel Cards */
+    .channel-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+    .ch-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow);
+      min-height: 205px;
+    }
+    .ch-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 4px;
+      margin-bottom: 8px;
+    }
+    .ch-title {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .ch-badge {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: #f1ede4;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .ch-items {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 10px;
+      flex: 1;
+    }
+    .ch-item {
+      background: var(--surface-soft);
+      border-radius: 10px;
+      padding: 7px 8px;
+    }
+    .ch-item-top {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--text);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .dot-tag {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 5px;
+      flex-shrink: 0;
+    }
+    .dot-발행, .dot-완료 { background: #e3f4e9; color: #256f42; }
+    .dot-예정, .dot-제작 { background: #e7f0fe; color: #245ec9; }
+    .dot-대기 { background: #f3ede1; color: #8c6a35; }
+    .ch-item-meta {
+      font-size: 10.5px;
+      color: var(--muted);
+      margin-top: 2px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .ch-btn {
+      width: 100%;
+      border: 0;
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
       cursor: pointer;
     }
-    footer {
-      margin-top: 26px;
-      font-size: 0.8rem;
+    .theme-plum .ch-btn { background: var(--plum); }
+    .theme-rose .ch-btn { background: var(--rose); }
+    .theme-sage .ch-btn { background: var(--sage); }
+    .theme-amber .ch-btn { background: var(--amber); }
+
+    /* Views */
+    .view { display: none; }
+    .view.active { display: block; }
+
+    /* Schedule View */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: var(--shadow);
+      margin-bottom: 12px;
+    }
+    .panel-title {
+      font-size: 15px;
+      font-weight: 800;
+      margin: 0 0 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .sched-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .sched-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .sched-time {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--blue);
+      min-width: 46px;
+    }
+    .sched-body { flex: 1; }
+    .sched-name { font-size: 13px; font-weight: 700; }
+    .sched-ch { font-size: 11px; color: var(--muted); }
+
+    /* Checklist View */
+    .ck-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 8px 0;
+      border-bottom: 1px solid #f2ece0;
+      cursor: pointer;
+      font-size: 12.5px;
+    }
+    .ck-item:last-child { border-bottom: 0; }
+    .ck-item input { width: 17px; height: 17px; margin-top: 2px; accent-color: var(--sage); flex-shrink: 0; }
+    .ck-item.done span { text-decoration: line-through; color: var(--muted); }
+    .reset-link {
+      font-size: 11.5px;
+      font-weight: 700;
       color: var(--muted);
-      text-align: center;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 9px;
+      cursor: pointer;
+    }
+
+    /* Bottom Tab Bar */
+    .tabbar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(255, 253, 249, 0.96);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-around;
+      padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+      z-index: 40;
+    }
+    .tab-btn {
+      background: none;
+      border: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      cursor: pointer;
+      padding: 4px 18px;
+      border-radius: 12px;
+    }
+    .tab-btn.active {
+      color: var(--blue);
+      background: #edf4ff;
+    }
+    .tab-ico { font-size: 18px; }
+
+    /* Modal */
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 18, 15, 0.45);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      z-index: 60;
+    }
+    .modal-bg.open { display: flex; }
+    .modal-sheet {
+      width: 100%;
+      max-width: 520px;
+      max-height: 82vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border-radius: 22px 22px 0 0;
+      padding: 18px 16px 26px;
+      box-shadow: 0 -10px 30px rgba(0,0,0,0.18);
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .modal-close {
+      border: 0;
+      background: #efe9dc;
+      border-radius: 999px;
+      width: 30px;
+      height: 30px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    .ext-link {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--blue);
+      text-decoration: none;
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div>
-        <h1>📊 시루모리 채널 운영 & 안전규칙 현황판</h1>
-        <p class="sub">발행 전 체크리스트 · 일일/주간 한도 · 48시간 성과 판정 기준</p>
+  <div class="app">
+    <div class="topbar">
+      <div class="brand">
+        <div class="brand-icon">ㅂ</div>
+        <span>Sirumori Office</span>
       </div>
-      <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
-        <span class="badge-ref">기준: doncopy.app DB (2026-12-05)</span>
-        <button class="reset-btn" onclick="resetChecks()">체크 초기화</button>
+      <div class="live-pill">
+        <span class="live-dot"></span>
+        <span id="liveBadge">LIVE · 12.09</span>
       </div>
-    </header>
+    </div>
 
-    <section class="summary">
-      <div class="kpi"><div class="num">5개</div><div class="lbl">운영 채널</div></div>
-      <div class="kpi"><div class="num">1편/일</div><div class="lbl">스레드 안전 한도 (20:00)</div></div>
-      <div class="kpi"><div class="num">3편/주</div><div class="lbl">네이버 블로그 (월·수·금)</div></div>
-      <div class="kpi"><div class="num" id="done-count">0 / 24</div><div class="lbl">체크리스트 완료</div></div>
-    </section>
+    <!-- HOME VIEW -->
+    <div id="view-home" class="view active">
+      <div class="hero-card">
+        <img src="office-banner.png" alt="ㅂ 비서실" />
+        <div class="speech-bubble">
+          <div class="speech-name">ㅂ 비서</div>
+          <div class="speech-text" id="bubbleText">오늘 예정 4건, 최근 3일 발행 12건 정리했어요!</div>
+        </div>
+      </div>
 
-    <main class="grid" id="cards"></main>
+      <div class="summary-grid">
+        <div class="sum-tile">
+          <div class="sum-val green" id="sumChannels">4채널</div>
+          <div class="sum-lbl">가동</div>
+        </div>
+        <div class="sum-tile">
+          <div class="sum-val" id="sumPublished">12건</div>
+          <div class="sum-lbl">누적 발행</div>
+        </div>
+        <div class="sum-tile">
+          <div class="sum-val blue" id="sumScheduled">4건</div>
+          <div class="sum-lbl">오늘 주요</div>
+        </div>
+        <div class="sum-tile">
+          <div class="sum-val amber" id="sumChecks">0/24</div>
+          <div class="sum-lbl">체크 완료</div>
+        </div>
+      </div>
 
-    <footer>
-      이 현황판은 실전 안전 수칙 체크용이며, 플랫폼 공식 약관 변경 시 최신 안내를 함께 확인합니다. (체크 상태는 브라우저에 자동 저장)
-    </footer>
+      <div class="channel-grid" id="channelGrid"></div>
+    </div>
+
+    <!-- SCHEDULE VIEW -->
+    <div id="view-schedule" class="view">
+      <div class="panel">
+        <div class="panel-title">
+          <span>📅 오늘 비서실 자동 스케줄</span>
+          <span style="font-size:11px; color:var(--muted)" id="updatedStamp"></span>
+        </div>
+        <div id="scheduleList"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-title"><span>🕒 최근 발행 · 진행 링크</span></div>
+        <div id="recentLinks"></div>
+      </div>
+    </div>
+
+    <!-- CHECK VIEW -->
+    <div id="view-check" class="view">
+      <div class="panel">
+        <div class="panel-title">
+          <span>✅ 발행 전 안전규칙 체크</span>
+          <button class="reset-link" onclick="resetChecks()">초기화</button>
+        </div>
+        <div id="checkList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM TAB BAR -->
+  <nav class="tabbar">
+    <button class="tab-btn active" onclick="switchTab('home', this)">
+      <span class="tab-ico">🏠</span><span>홈</span>
+    </button>
+    <button class="tab-btn" onclick="switchTab('schedule', this)">
+      <span class="tab-ico">📅</span><span>일정</span>
+    </button>
+    <button class="tab-btn" onclick="switchTab('check', this)">
+      <span class="tab-ico">✅</span><span>체크</span>
+    </button>
+  </nav>
+
+  <!-- DETAIL MODAL -->
+  <div class="modal-bg" id="modalBg" onclick="if(event.target===this) closeModal()">
+    <div class="modal-sheet" id="modalSheet"></div>
   </div>
 
   <script>
-    const CHANNELS = [
-      {
-        id: 'threads',
-        title: '🧵 스레드',
-        handle: '@sirumori',
-        limit: '신규 글 하루 1건(20:00) · 답글 하루 5건(10분 간격)',
-        rules: [
-          { code: 'TH-1', req: true, text: '본문(1/2) 가격·링크 금지, 링크는 첫 댓글(2/2)에 1개만' },
-          { code: 'TH-2', req: true, text: '남의 글 답글 하루 5건·10분 간격·매번 다른 문장' },
-          { code: 'TH-3', req: false, text: '최근 30일 인사이트 피크 30분 전 발행' },
-          { code: 'TH-4', req: false, text: '첫 댓글 링크는 달기 전 직접 열어 확인' },
-          { code: 'TH-5', req: true, text: '이전 글 문장 재사용 금지 (훅 변주)' }
-        ],
-        verify: '48시간 뒤 조회·반응·프로필 방문·팔로우 기록 (팔로우 0이면 마무리 문장 교체)'
-      },
-      {
-        id: 'instagram',
-        title: '📸 인스타그램',
-        handle: '@sirumori.log',
-        limit: '게시물 주 4건 · 릴스 주 2건 · 댓글 답글 하루 20건',
-        rules: [
-          { code: 'IG-1', req: true, text: 'AI 이미지·영상 업로드 시 AI 라벨 켜기' },
-          { code: 'IG-2', req: true, text: '타 계정 동일 영상 재업로드 금지 (첫 장면 변주)' },
-          { code: 'IG-3', req: false, text: '해시태그 5~8개, 매번 같은 조합 복사 금지' },
-          { code: 'IG-4', req: true, text: '자동 팔로우·좋아요 도구 사용 금지' },
-          { code: 'IG-5', req: false, text: '첫 3초 안에 결론, 자막 한 줄 6단어 이내' }
-        ],
-        verify: '48시간 뒤 도달·저장·공유 기록 (저장률 1% 미만이면 캡션 첫 줄 교체)'
-      },
-      {
-        id: 'naver_blog',
-        title: '📝 네이버 블로그',
-        handle: '쇼핑의파트너',
-        limit: '주 3회(월·수·금 09:00) · 최소 24시간 간격 · 자동발행 금지',
-        rules: [
-          { code: 'NB-1', req: true, text: 'AI 자동 발행·대량 수정·비공개 후 재발행 금지' },
-          { code: 'NB-2', req: true, text: '임시저장 후 30% 이상 수정 발행 피하고 한 번에 완성' },
-          { code: 'NB-3', req: true, text: '한 주제에 한 편 원칙 (중복 글 금지)' },
-          { code: 'NB-4', req: false, text: '외부 링크 본문 하단 1개 + 공정위 대가 표시 필수' },
-          { code: 'NB-5', req: false, text: '검색 질문 5개 먼저 정리해 첫 소제목 아래 바로 답하기' }
-        ],
-        verify: '발행 3일 뒤 조회·유입 검색어·체류 시간 기록'
-      },
-      {
-        id: 'youtube_shorts',
-        title: '🎬 유튜브 쇼츠',
-        handle: '시루콩 채널',
-        limit: '하루 최대 2편 · 주 10편 · 최소 180분 간격',
-        rules: [
-          { code: 'YT-1', req: true, text: '사실적 AI 장면·AI 음악 중심 시 AI 사용 고지' },
-          { code: 'YT-2', req: true, text: '같은 첫 문장 3편 초과 금지, 매 편 갈등·결말 다르게' },
-          { code: 'YT-3', req: true, text: '타 채널 영상 그대로 재업로드 금지' },
-          { code: 'YT-4', req: false, text: '업로드 직후 AI 라벨·설명 첫 줄·고정 댓글 확인' },
-          { code: 'YT-5', req: false, text: '48시간 뒤 노출·조회·평균 시청 비율·구독 기록' }
-        ],
-        verify: '평균 시청 비율 50% 미만이면 첫 3초 훅 교체'
-      },
-      {
-        id: 'shopping_connect',
-        title: '🛍️ 쇼핑커넥트',
-        handle: '브랜드커넥트',
-        limit: '공동구매 마감 1일 전·당일 점검 · 대가 표시 필수',
-        rules: [
-          { code: 'SC-1', req: true, text: '경제적 대가 표시 문구 누락 금지' },
-          { code: 'SC-2', req: true, text: '마감 지난 공동구매 링크 방치 금지' },
-          { code: 'SC-3', req: false, text: '상품 효능은 판매 페이지 표현 범위 안에서만 작성' },
-          { code: 'SC-4', req: true, text: '수수료율·정산 조건은 캠페인 화면에서 직접 확인' }
-        ],
-        verify: '정산 예정일 7일 뒤 실제 정산액과 계산값 대조'
-      }
+    const CHECK_RULES = [
+      { id: "TH-1", text: "[스레드] 본문 1/2 가격·링크 금지, 첫 댓글(2/2)에만 1개" },
+      { id: "TH-2", text: "[스레드] 하루 답글 5건 한도 · 매번 다른 문장" },
+      { id: "TH-3", text: "[스레드] 피크 30분 전(20:00) 하루 1편 발행" },
+      { id: "TH-4", text: "[스레드] 첫 댓글 링크 사전 열람·품절 확인" },
+      { id: "TH-5", text: "[스레드] 이전 글 문장 재사용 금지 · 훅 변주" },
+      { id: "IG-1", text: "[인스타] AI 생성 콘텐츠 라벨 켜기" },
+      { id: "IG-2", text: "[인스타] 해시태그 5~8개 · 본문 1~2줄" },
+      { id: "IG-3", text: "[인스타] 댓글·DM 유도 한 줄 넣기" },
+      { id: "NB-1", text: "[블로그] 발행 후 24시간 내 제목·본문 대량 수정 금지" },
+      { id: "NB-2", text: "[블로그] 자동 발행 금지 (초안 → 승인 후 발행)" },
+      { id: "NB-3", text: "[블로그] 사진 3장+ · 실제 경험/비교 2~3줄" },
+      { id: "NB-4", text: "[블로그] 본문 중간 질문 5개로 체류시간 확보" },
+      { id: "YT-1", text: "[쇼츠] AI 생성·수정 콘텐츠 고지 켜기" },
+      { id: "YT-2", text: "[쇼츠] 같은 대본·배경 반복 금지 · 48시간 판정" },
+      { id: "SC-1", text: "[제휴] 대가성 문구 맨 위/끝 명시" },
+      { id: "SC-2", text: "[제휴] 가격·할인율 확인 날짜 함께 적기" }
     ];
+    const STORE_KEY = "sirumori_office_checks_v2";
+    let checks = JSON.parse(localStorage.getItem(STORE_KEY) || "{}");
+    let appData = null;
 
-    function render() {
-      const container = document.getElementById('cards');
-      let total = 0, done = 0;
-      container.innerHTML = CHANNELS.map(ch => {
-        const items = ch.rules.map((r, idx) => {
-          total++;
-          const key = `chk_${ch.id}_${r.code}`;
-          const checked = localStorage.getItem(key) === '1';
-          if (checked) done++;
-          return `
-            <li>
-              <input type="checkbox" id="${key}" ${checked ? 'checked' : ''} onchange="toggle('${key}', this.checked)" />
-              <label for="${key}" style="cursor:pointer;">
-                <span class="${r.req ? 'tag-req' : 'tag-rec'}">${r.req ? '필수' : '권장'}</span>
-                <strong>${r.code}</strong> ${r.text}
-              </label>
-            </li>
-          `;
-        }).join('');
-
-        return `
-          <article class="card">
-            <div class="card-head">
-              <h2 class="card-title">${ch.title}</h2>
-              <span class="handle">${ch.handle}</span>
-            </div>
-            <div class="limit-box">
-              <strong>일일/주간 한도</strong>
-              ${ch.limit}
-            </div>
-            <ul class="rules">${items}</ul>
-            <div class="verify"><strong>검증:</strong> ${ch.verify}</div>
-          </article>
-        `;
-      }).join('');
-      document.getElementById('done-count').textContent = `${done} / ${total}`;
+    function updateCheckCounter() {
+      const done = CHECK_RULES.filter(r => checks[r.id]).length;
+      document.getElementById("sumChecks").textContent = `${done}/${CHECK_RULES.length}`;
     }
 
-    function toggle(key, val) {
-      localStorage.setItem(key, val ? '1' : '0');
-      render();
+    function renderChecks() {
+      const el = document.getElementById("checkList");
+      el.innerHTML = CHECK_RULES.map(r => `
+        <label class="ck-item ${checks[r.id] ? 'done' : ''}">
+          <input type="checkbox" ${checks[r.id] ? 'checked' : ''} onchange="toggleCheck('${r.id}', this.checked)" />
+          <span><strong>${r.id}</strong> ${r.text}</span>
+        </label>
+      `).join("");
+      updateCheckCounter();
+    }
+
+    function toggleCheck(id, val) {
+      checks[id] = val;
+      localStorage.setItem(STORE_KEY, JSON.stringify(checks));
+      renderChecks();
     }
 
     function resetChecks() {
-      Object.keys(localStorage).forEach(k => { if (k.startsWith('chk_')) localStorage.removeItem(k); });
-      render();
+      checks = {};
+      localStorage.removeItem(STORE_KEY);
+      renderChecks();
     }
 
-    render();
+    function renderApp(data) {
+      appData = data;
+      document.getElementById("liveBadge").textContent = `LIVE · ${data.liveBadge}`;
+      document.getElementById("bubbleText").textContent = data.bubbleText;
+      document.getElementById("sumChannels").textContent = data.summary.activeChannels;
+      document.getElementById("sumPublished").textContent = data.summary.publishedCount;
+      document.getElementById("sumScheduled").textContent = data.summary.scheduledToday;
+      document.getElementById("updatedStamp").textContent = `갱신 ${data.updatedAt}`;
+
+      document.getElementById("channelGrid").innerHTML = data.channels.map(ch => `
+        <div class="ch-card theme-${ch.theme}">
+          <div>
+            <div class="ch-head">
+              <div class="ch-title"><span>${ch.icon}</span><span>${ch.name}</span></div>
+              <span class="ch-badge">${ch.badge}</span>
+            </div>
+            <div class="ch-items">
+              ${ch.items.slice(0, 2).map(it => `
+                <div class="ch-item">
+                  <div class="ch-item-top">
+                    <span class="dot-tag dot-${it.status}">${it.status}</span>
+                    <span>${it.title}</span>
+                  </div>
+                  <div class="ch-item-meta">${it.meta}</div>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+          <button class="ch-btn" onclick="openChannel('${ch.id}')">
+            <span>상세 보기</span><span>→</span>
+          </button>
+        </div>
+      `).join("");
+
+      document.getElementById("scheduleList").innerHTML = data.schedule.map(s => `
+        <div class="sched-row">
+          <div class="sched-time">${s.time}</div>
+          <div class="sched-body">
+            <div class="sched-name">${s.title}</div>
+            <div class="sched-ch">${s.channel}</div>
+          </div>
+          <span class="ch-badge">${s.status}</span>
+        </div>
+      `).join("");
+
+      const linkItems = data.channels.flatMap(ch => ch.items.filter(i => i.url).map(i => ({...i, chName: ch.name, icon: ch.icon})));
+      document.getElementById("recentLinks").innerHTML = linkItems.map(i => `
+        <div class="sched-row">
+          <div style="font-size:18px">${i.icon}</div>
+          <div class="sched-body">
+            <div class="sched-name">${i.title}</div>
+            <div class="sched-ch">${i.chName} · ${i.meta}</div>
+            <a class="ext-link" href="${i.url}" target="_blank" rel="noopener">게시물 열기 ↗</a>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function openChannel(id) {
+      if (!appData) return;
+      const ch = appData.channels.find(c => c.id === id);
+      if (!ch) return;
+      document.getElementById("modalSheet").innerHTML = `
+        <div class="modal-head">
+          <div>
+            <div style="font-size:17px; font-weight:800;">${ch.icon} ${ch.name} <span style="font-size:12px; color:var(--muted); font-weight:600;">${ch.handle}</span></div>
+            <div style="font-size:12px; color:var(--muted); margin-top:2px;">${ch.ruleSummary}</div>
+          </div>
+          <button class="modal-close" onclick="closeModal()">✕</button>
+        </div>
+        <div style="background:#f6f1e7; border-radius:12px; padding:10px 12px; font-size:12px; font-weight:700; margin-bottom:12px;">
+          📌 다음 할 일: ${ch.nextAction}
+        </div>
+        <div style="display:flex; flex-direction:column; gap:8px;">
+          ${ch.items.map(it => `
+            <div class="ch-item" style="padding:10px 12px;">
+              <div class="ch-item-top" style="white-space:normal;">
+                <span class="dot-tag dot-${it.status}">${it.status}</span>
+                <span>${it.title}</span>
+              </div>
+              <div class="ch-item-meta">${it.meta}</div>
+              ${it.url ? `<a class="ext-link" href="${it.url}" target="_blank" rel="noopener">실제 게시물 보기 ↗</a>` : ''}
+            </div>
+          `).join("")}
+        </div>
+      `;
+      document.getElementById("modalBg").classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("modalBg").classList.remove("open");
+    }
+
+    function switchTab(name, btn) {
+      document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+      document.getElementById("view-" + name).classList.add("active");
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    renderChecks();
+    fetch("data.json?t=" + Date.now())
+      .then(r => r.json())
+      .then(renderApp)
+      .catch(() => {});
   </script>
 </body>
 </html>

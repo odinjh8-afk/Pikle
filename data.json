@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11 20:33",
-  "liveBadge": "12.11",
+  "updatedAt": "2026-12-12 09:35",
+  "liveBadge": "12.12",
   "assistantName": "비서",
-  "bubbleText": "블로그 탄소매트 발행과 경품 6건·네이버 리뷰 완료! 스레드 밤 글 승인 대기 중이에요",
+  "bubbleText": "크몽 전자책 #910228 심사 제출 완료! 오늘은 모리 물멍 릴스와 스레드 밤 글이 예정돼 있어요",
   "summary": {
     "activeChannels": "4채널",
-    "publishedCount": "18건",
+    "publishedCount": "19건",
     "scheduledToday": "12건",
     "notes": "정상 가동"
   },
@@ -19,11 +19,11 @@
       "theme": "plum",
       "ruleSummary": "하루 1편 · 답글 5건 · 본문 링크 금지",
       "items": [
+        { "status": "발행", "title": "겨울 소파 털·정전기 0원 살림 팁", "meta": "12/11 20:51 · 살림 꿀템", "url": "https://www.threads.com/@sirumori/post/DgzqfLZkShJ" },
         { "status": "발행", "title": "겨울 밤 난방 세팅 1~4번 참여형", "meta": "12/10 22:29 · 참여형", "url": "https://www.threads.com/@sirumori/post/DgxQ1IlkUFI" },
-        { "status": "발행", "title": "크리스마스 트리×고양이 체크리스트 6가지", "meta": "12/09 22:41 · 산타 사진", "url": "https://www.threads.com/@sirumori/post/DgutcuCEer0" },
-        { "status": "발행", "title": "겨울에 제일 하기 싫은 집안일 1~4", "meta": "12/08 20:08 · 참여형", "url": "https://www.threads.com/@sirumori/post/Dgr3GUpkVxS" }
+        { "status": "발행", "title": "크리스마스 트리×고양이 체크리스트 6가지", "meta": "12/09 22:41 · 산타 사진", "url": "https://www.threads.com/@sirumori/post/DgutcuCEer0" }
       ],
-      "nextAction": "오늘 20:00 소파 정전기·털 팁 초안 승인 대기 · 21:30 밤 댓글 확인 예정"
+      "nextAction": "오늘 12:00·21:30 새 댓글 확인 · 20:00 스레드 초안 준비 · 12/13 정전기 글 48h 성과 확인"
     },
     {
       "id": "instagram",
@@ -32,13 +32,13 @@
       "handle": "@sirumori.log",
       "badge": "릴스 2편",
       "theme": "rose",
-      "ruleSummary": "2일 간격(주 2회) · AI 라벨 필수 · 해시태그 5~8개",
+      "ruleSummary": "2일 간격(주 2회) · 한·영 병기 · 해시태그 5~8개",
       "items": [
         { "status": "발행", "title": "피곤에 쩌든 모리 실물 릴스 16초", "meta": "12/10 업로드 완료" },
         { "status": "발행", "title": "시루·모리 산타 듀엣 10초 릴스", "meta": "12/08 첫 릴스 업로드 완료" },
-        { "status": "대기", "title": "모리 물멍 ASMR 실물 릴스 16초", "meta": "12/12 저녁 업로드 확정" }
+        { "status": "대기", "title": "모리 물멍 ASMR 실물 릴스 16초", "meta": "12/12 저녁 업로드 확정 (한·영 병기)" }
       ],
-      "nextAction": "12/12 저녁 모리 물멍 ASMR 릴스 업로드 예정 · 시루 생일빵은 12/14 이후"
+      "nextAction": "오늘 저녁 7~9시 모리 물멍 ASMR 릴스 업로드 · 시루 생일빵은 12/14 이후"
     },
     {
       "id": "naver_blog",
@@ -47,42 +47,42 @@
       "handle": "쇼핑의파트너",
       "badge": "발행 4건",
       "theme": "sage",
-      "ruleSummary": "월·수·금 09시 · 사진 3장+ · 대량수정 금지",
+      "ruleSummary": "월·수·금 09시 · 사진 3장+ · 3종 분석 적용",
       "items": [
         { "status": "발행", "title": "한일의료기 바람개비 탄소매트 정리", "meta": "12/11 09:41 · 쇼핑커넥트 제휴", "url": "https://blog.naver.com/kurenai8597/224512090696" },
         { "status": "발행", "title": "겨울 결로·곰팡이 잡는 환기·습도", "meta": "12/09 12:53 · 정보 글 (폰 직접 발행)", "url": "https://blog.naver.com/kurenai8597/224509747856" },
         { "status": "발행", "title": "겨울 난방비 줄이는 4가지 기준", "meta": "12/07 09:26 · 정보 글", "url": "https://blog.naver.com/kurenai8597/224506814042" }
       ],
-      "nextAction": "다음 초안 12/14(월) 09:00 · 애드포스트 재검수 2027-01-02"
+      "nextAction": "다음 초안 12/14(월) 09:00 (데이터랩·통계·어드바이저 적용) · 애드포스트 2027-01-02"
     },
     {
       "id": "shorts_affiliate",
       "icon": "🎬",
-      "name": "쇼츠 · 제휴",
-      "handle": "유튜브 · 쇼핑커넥트",
-      "badge": "준비 중",
+      "name": "쇼츠 · 제휴 · 전자책",
+      "handle": "유튜브 · 쇼핑커넥트 · 크몽",
+      "badge": "크몽 심사중",
       "theme": "amber",
       "ruleSummary": "AI 고지 · 대가 표시 · 가격 확인일 표기",
       "items": [
+        { "status": "심사중", "title": "크몽 전자책 #910228 심사 제출 완료", "meta": "12/12 06:55 · 13,000원 (영업일 7일 이내)", "url": "https://kmong.com/my-gigs" },
         { "status": "대기", "title": "시루·모리 히어로 변신 합본 16.6초", "meta": "12/11 제작 완료 · 유튜브 숏츠 업로드 예정" },
-        { "status": "발행", "title": "한일 탄소매트 쇼핑커넥트 발행 완료", "meta": "12/11 블로그 제휴 반영" },
-        { "status": "발행", "title": "토스 쉐어링크 첫 테스트 (캡슐세제)", "meta": "12/07 스레드 연계 완료" }
+        { "status": "발행", "title": "한일 탄소매트 쇼핑커넥트 발행 완료", "meta": "12/11 블로그 제휴 반영" }
       ],
-      "nextAction": "히어로 합본 유튜브 숏츠 업로드 확인 · 쿠팡 파트너스 링크는 보류 유지"
+      "nextAction": "크몽 전자책 결과 확인(12/17·12/23) · 히어로 합본 유튜브 숏츠 업로드 확인"
     }
   ],
   "schedule": [
-    { "time": "05:33", "title": "아침 브리핑", "channel": "전체", "status": "완료" },
+    { "time": "05:33", "title": "아침 브리핑 (날씨·일정)", "channel": "전체", "status": "완료" },
+    { "time": "06:55", "title": "크몽 전자책 #910228 심사 제출", "channel": "전자책", "status": "완료" },
     { "time": "07:00", "title": "네이버페이 앱 3탭 안내", "channel": "생활 루틴", "status": "완료" },
-    { "time": "09:00", "title": "카드사 웹 이벤트 확인 (0건)", "channel": "생활 루틴", "status": "완료" },
-    { "time": "09:00", "title": "블로그 한일 탄소매트 발행 완료", "channel": "네이버 블로그", "status": "완료" },
-    { "time": "09:30", "title": "스레드 대댓글 2건 · 비서실 현황판", "channel": "대시보드", "status": "완료" },
-    { "time": "10:00", "title": "체험단 3건(미당첨) · 경품 발표 확인", "channel": "생활 루틴", "status": "완료" },
-    { "time": "11:00", "title": "공공기관 경품 3건 응모 완료", "channel": "경품 루틴", "status": "완료" },
-    { "time": "12:00", "title": "스레드 정오 새 댓글 확인 (0건)", "channel": "스레드", "status": "완료" },
-    { "time": "17:00", "title": "인스타 점검 · 경품 3건 추가 응모 완료", "channel": "경품 루틴", "status": "완료" },
-    { "time": "18:30", "title": "네이버 리뷰(+500원) · 설문(갤럽 1,300P)", "channel": "생활 루틴", "status": "완료" },
-    { "time": "20:00", "title": "스레드 밤 초안 승인 대기 · 20:30 현황판", "channel": "스레드", "status": "진행" },
+    { "time": "09:00", "title": "카드사 이벤트 (신한 1건 후보)", "channel": "생활 루틴", "status": "완료" },
+    { "time": "09:30", "title": "설문 출석 · 비서실 현황판 업데이트", "channel": "대시보드", "status": "진행" },
+    { "time": "10:00", "title": "당첨 발표 확인 (경품·체험단)", "channel": "생활 루틴", "status": "예정" },
+    { "time": "11:00", "title": "공공기관·대기업 경품 응모", "channel": "경품 루틴", "status": "예정" },
+    { "time": "12:00", "title": "스레드 정오 새 댓글 확인", "channel": "스레드", "status": "예정" },
+    { "time": "17:00", "title": "인스타 릴스 점검 · 오후 경품 응모", "channel": "전체", "status": "예정" },
+    { "time": "18:30", "title": "쇼핑 리뷰 · 설문 저녁 순회", "channel": "생활 루틴", "status": "예정" },
+    { "time": "20:00", "title": "스레드 밤 포스팅 · 20:30 현황판", "channel": "스레드", "status": "예정" },
     { "time": "21:30", "title": "스레드 밤 댓글 · 22:00 체험단 후보", "channel": "전체", "status": "예정" }
   ]
 }

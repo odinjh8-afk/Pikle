@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-14 09:34",
+  "updatedAt": "2026-12-14 20:34",
   "liveBadge": "12.14",
   "assistantName": "비서",
-  "bubbleText": "스레드 08시 단문·첫 댓글 발행 완료! 블로그 09시 실내 빨래 정보 글 발행 중이고, 카드사 이벤트는 오늘 신규 0건이에요",
+  "bubbleText": "블로그 12/14 정보 글 발행과 스레드 12시 대댓글 5건·경품 9건 응모·인스타 시루 생일빵 업로드까지 완료! 지금은 스레드 20시 장문 승인 대기 중이에요",
   "summary": {
     "activeChannels": "4채널",
-    "publishedCount": "22건",
+    "publishedCount": "24건",
     "scheduledToday": "12건",
     "notes": "정상 가동"
   },
@@ -19,41 +19,41 @@
       "theme": "plum",
       "ruleSummary": "하루 2회(08·20시) · 선댓글 3건 · 1등 4곳 알림 ON",
       "items": [
-        { "status": "발행", "title": "월요일 아침 알람 × 시루·모리 이불 식빵", "meta": "12/14 09:00 발행 · 단문·첫 댓글 (팔로워 34명)", "url": "https://www.threads.com/@sirumori/post/Dg6HVLVk-nN" },
-        { "status": "발행", "title": "겨울 실내건조 쉰내 + 1~4번 참여형", "meta": "12/13 20:26 발행 · 사진·첫 댓글 포함", "url": "https://www.threads.com/@sirumori/post/Dg4xJeMESLs" },
-        { "status": "발행", "title": "겨울 고양이 × 1인용 전기장판 단문", "meta": "12/13 10:43 발행 · 첫 댓글 1건 (팔로워 32명)", "url": "https://www.threads.com/@sirumori/post/Dg3uftukckh" }
+        { "status": "대기", "title": "겨울 고양이 음수량·가습기 체크리스트 4가지", "meta": "12/14 20:00 장문 초안 전달 · 승인 대기 중" },
+        { "status": "발행", "title": "월요일 아침 알람 × 시루·모리 이불 식빵", "meta": "12/14 09:00 발행 · 단문·첫 댓글 · 12시 대댓글 5건 완료", "url": "https://www.threads.com/@sirumori/post/Dg6HVLVk-nN" },
+        { "status": "발행", "title": "겨울 실내건조 쉰내 + 1~4번 참여형", "meta": "12/13 20:26 발행 · 사진·첫 댓글 포함", "url": "https://www.threads.com/@sirumori/post/Dg4xJeMESLs" }
       ],
-      "nextAction": "오늘 12:00 정오 댓글(어제 이월 4건 포함) · 20:00 저녁 장문 초안"
+      "nextAction": "20:00 장문 초안 승인 대기 중 · 21:30 밤 댓글·대댓글 확인"
     },
     {
       "id": "instagram",
       "icon": "📸",
       "name": "인스타그램",
       "handle": "@sirumori.log",
-      "badge": "릴스 2편",
+      "badge": "릴스 3편",
       "theme": "rose",
       "ruleSummary": "2일 간격(주 2회) · 한·영 병기 · 해시태그 5~8개",
       "items": [
+        { "status": "발행", "title": "시루 생일빵 노래 AI 릴스 10초", "meta": "12/14 19:50 업로드 완료 · AI 라벨 ON" },
         { "status": "대기", "title": "모리 물멍 ASMR 실물 릴스 16초", "meta": "12/12 저녁 업로드 안내 완료 (업로드 확인 대기)" },
-        { "status": "발행", "title": "피곤에 쩌든 모리 실물 릴스 16초", "meta": "12/10 업로드 완료" },
-        { "status": "발행", "title": "시루·모리 산타 듀엣 10초 릴스", "meta": "12/08 첫 릴스 업로드 완료" }
+        { "status": "발행", "title": "피곤에 쩌든 모리 실물 릴스 16초", "meta": "12/10 업로드 완료 · 조회 117 / 평균 2초" }
       ],
-      "nextAction": "모리 물멍 ASMR 릴스 업로드 및 이전 릴스 48h 인사이트 확인 · 시루 생일빵은 12/14 이후"
+      "nextAction": "12/16 모리 배 눕기 실물 릴스(TV 크롭·밝기 보정) 제작 · 시루 생일빵 인사이트 확인"
     },
     {
       "id": "naver_blog",
       "icon": "📝",
       "name": "네이버 블로그",
       "handle": "쇼핑의파트너",
-      "badge": "발행 4건",
+      "badge": "발행 5건",
       "theme": "sage",
       "ruleSummary": "월·수·금 09시 · 사진 3장+ · 3종 분석 적용",
       "items": [
-        { "status": "발행중", "title": "겨울 실내 빨래 냄새 잡는 4가지 기준", "meta": "12/14 09:18 승인 · 정보 글 발행 진행중" },
+        { "status": "발행", "title": "겨울 실내 빨래 냄새 잡는 4가지 기준", "meta": "12/14 09:46 · 일상·생각 / 홈판 테스트", "url": "https://blog.naver.com/kurenai8597/224515229272" },
         { "status": "발행", "title": "한일의료기 바람개비 탄소매트 정리", "meta": "12/11 09:41 · 쇼핑커넥트 제휴", "url": "https://blog.naver.com/kurenai8597/224512090696" },
         { "status": "발행", "title": "겨울 결로·곰팡이 잡는 환기·습도", "meta": "12/09 12:53 · 정보 글 (폰 직접 발행)", "url": "https://blog.naver.com/kurenai8597/224509747856" }
       ],
-      "nextAction": "12/14 정보 글 발행 완료 확인 · 다음 12/16(수) 09:00 제휴 글 · 애드포스트 2027-01-02"
+      "nextAction": "12/16(수) 09:00 제휴 글 (이브제로 샤워기 헤드 18%) · 애드포스트 2027-01-02"
     },
     {
       "id": "shorts_affiliate",
@@ -75,14 +75,14 @@
     { "time": "05:33", "title": "아침 브리핑 (날씨·일정)", "channel": "전체", "status": "완료" },
     { "time": "07:00", "title": "네이버페이 앱 3탭 안내", "channel": "생활 루틴", "status": "완료" },
     { "time": "08:00", "title": "스레드 단문 초안·게시 완료", "channel": "스레드", "status": "완료" },
-    { "time": "09:00", "title": "블로그 정보 글 발행 · 카드사 0건", "channel": "전체", "status": "진행중" },
-    { "time": "09:30", "title": "설문 출석 · 비서실 현황판 업데이트", "channel": "대시보드", "status": "진행중" },
-    { "time": "10:00", "title": "당첨 발표 확인 (11번가 체험단 3건 등)", "channel": "생활 루틴", "status": "예정" },
-    { "time": "11:00", "title": "공공기관·대기업 경품 탐색", "channel": "경품 루틴", "status": "예정" },
-    { "time": "12:00", "title": "스레드 정오 댓글 (이월 4건 포함)", "channel": "스레드", "status": "예정" },
-    { "time": "17:00", "title": "인스타 릴스 점검 · 오후 경품", "channel": "전체", "status": "예정" },
-    { "time": "18:30", "title": "쇼핑 리뷰 · 설문 저녁 순회", "channel": "생활 루틴", "status": "예정" },
-    { "time": "20:00", "title": "스레드 20시 장문 · 20:30 현황판", "channel": "전체", "status": "예정" },
+    { "time": "09:00", "title": "블로그 정보 글 발행 · 카드사 0건", "channel": "전체", "status": "완료" },
+    { "time": "09:30", "title": "설문 출석 · 비서실 현황판 업데이트", "channel": "대시보드", "status": "완료" },
+    { "time": "10:00", "title": "당첨 발표 확인 (11번가 체험단 3건 미당첨)", "channel": "생활 루틴", "status": "완료" },
+    { "time": "11:00", "title": "오전 공공기관 경품 4건 응모 완료", "channel": "경품 루틴", "status": "완료" },
+    { "time": "12:00", "title": "스레드 정오 대댓글 5건 게시 완료", "channel": "스레드", "status": "완료" },
+    { "time": "17:00", "title": "시루 생일빵 릴스 업로드 · 오후 경품 5건 완료", "channel": "전체", "status": "완료" },
+    { "time": "18:30", "title": "쇼핑 리뷰 0건 · 갤럽 설문 2건 확인", "channel": "생활 루틴", "status": "완료" },
+    { "time": "20:00", "title": "스레드 20시 장문 승인 대기 · 20:30 현황판", "channel": "전체", "status": "진행중" },
     { "time": "21:30", "title": "스레드 밤 댓글 · 22:00 체험단 후보", "channel": "전체", "status": "예정" }
   ]
 }

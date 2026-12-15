@@ -453,6 +453,13 @@
     <div id="view-schedule" class="view">
       <div class="panel">
         <div class="panel-title">
+          <span>📆 이번 주 7일 일정</span>
+          <span style="font-size:11px; color:var(--muted)" id="weeklyRange"></span>
+        </div>
+        <div id="weeklyScheduleList"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-title">
           <span>📅 오늘 비서실 자동 스케줄</span>
           <span style="font-size:11px; color:var(--muted)" id="updatedStamp"></span>
         </div>
@@ -576,6 +583,18 @@
           <button class="ch-btn" onclick="openChannel('${ch.id}')">
             <span>상세 보기</span><span>→</span>
           </button>
+        </div>
+      `).join("");
+
+      document.getElementById("weeklyRange").textContent = data.weeklyRange || "";
+      document.getElementById("weeklyScheduleList").innerHTML = (data.weeklySchedule || []).map(w => `
+        <div class="sched-row" style="align-items:flex-start;">
+          <div class="sched-time" style="min-width:58px; padding-top:2px;">${w.date}</div>
+          <div class="sched-body">
+            <div class="sched-name">${w.title}</div>
+            <div class="sched-ch" style="margin-top:3px; line-height:1.45;">${w.detail}</div>
+          </div>
+          <span class="ch-badge">${w.tag}</span>
         </div>
       `).join("");
 

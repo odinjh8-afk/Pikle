@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15 09:33",
+  "updatedAt": "2026-12-15 20:33",
   "liveBadge": "12.15",
   "assistantName": "비서",
-  "bubbleText": "오늘 아침 11번가 체험단 4건 신청을 마쳤고, 카드사 0건 확인과 스레드 08시 단문 초안 전달까지 완료했어요!",
+  "bubbleText": "오늘 정오 스레드 공감 댓글 3건과 오전 경품 4건 응모를 마쳤고, 스레드 20시 장문 초안과 오후 경품 4건 승인을 기다리고 있어요!",
   "summary": {
     "activeChannels": "4채널",
     "publishedCount": "25건",
@@ -19,11 +19,11 @@
       "theme": "plum",
       "ruleSummary": "하루 2회(08·20시) · 선댓글 3건 · 1등 4곳 알림 ON",
       "items": [
+        { "status": "대기", "title": "겨울 창문 결로·환기 팁 (1~4번 참여형)", "meta": "12/15 20:00 장문 초안 전달 · 승인 대기 중" },
         { "status": "대기", "title": "겨울 아침 차가운 바닥 × 이불 밖 탈출 공감", "meta": "12/15 08:00 단문 초안 전달 · 승인 대기 중" },
-        { "status": "발행", "title": "겨울 고양이 음수량·가습기 체크리스트 4가지", "meta": "12/14 22:02 발행 · 3단 타래 · 첫 댓글 완료", "url": "https://www.threads.com/@sirumori/post/Dg7g-vpEXZk" },
-        { "status": "발행", "title": "월요일 아침 알람 × 시루·모리 이불 식빵", "meta": "12/14 09:00 발행 · 단문·첫 댓글 · 12시 대댓글 5건 완료", "url": "https://www.threads.com/@sirumori/post/Dg6HVLVk-nN" }
+        { "status": "발행", "title": "겨울 고양이 음수량·가습기 체크리스트 4가지", "meta": "12/14 22:02 발행 · 3단 타래 · 12/15 정오 선댓글 3건 완료", "url": "https://www.threads.com/@sirumori/post/Dg7g-vpEXZk" }
       ],
-      "nextAction": "08:00 단문 초안 승인 대기 중 · 12:00 정오 댓글·선댓글 3건 · 20:00 장문 초안"
+      "nextAction": "20:00·08:00 초안 승인 대기 · 21:30 밤 대댓글 확인 (오늘 댓글 한도 3/5건)"
     },
     {
       "id": "instagram",
@@ -76,13 +76,13 @@
     { "time": "07:00", "title": "네이버페이 앱 3탭 안내", "channel": "생활 루틴", "status": "완료" },
     { "time": "08:00", "title": "스레드 단문 초안 전달 (승인 대기)", "channel": "스레드", "status": "진행중" },
     { "time": "09:00", "title": "카드사 웹 이벤트 0건 · 11번가 체험단 4건 신청", "channel": "생활 루틴", "status": "완료" },
-    { "time": "09:30", "title": "설문 출석 · 스마트패널 · 비서실 현황판 업데이트", "channel": "대시보드", "status": "진행중" },
-    { "time": "10:00", "title": "공공기관 경품 응모 · 11번가 발표 확인", "channel": "경품 루틴", "status": "예정" },
-    { "time": "11:00", "title": "오전 공공기관 경품 응모", "channel": "경품 루틴", "status": "예정" },
-    { "time": "12:00", "title": "스레드 정오 댓글·선댓글 3건", "channel": "스레드", "status": "예정" },
-    { "time": "17:00", "title": "오후 공공기관 경품 응모", "channel": "경품 루틴", "status": "예정" },
-    { "time": "18:30", "title": "설문 출석 · 쇼핑 리뷰 챙기기", "channel": "생활 루틴", "status": "예정" },
-    { "time": "20:00", "title": "스레드 20시 장문 · 20:30 현황판", "channel": "전체", "status": "예정" },
+    { "time": "09:30", "title": "설문 출석 · 스마트패널 · 비서실 현황판 업데이트", "channel": "대시보드", "status": "완료" },
+    { "time": "10:00", "title": "공공기관 경품·11번가 발표 확인", "channel": "경품 루틴", "status": "완료" },
+    { "time": "11:00", "title": "오전 공공기관 경품 4건 응모 완료", "channel": "경품 루틴", "status": "완료" },
+    { "time": "12:00", "title": "스레드 정오 공감 댓글 3건 게시 완료", "channel": "스레드", "status": "완료" },
+    { "time": "17:00", "title": "오후 경품 4건 후보 전달 (승인 대기)", "channel": "경품 루틴", "status": "진행중" },
+    { "time": "18:30", "title": "설문 출석(한국갤럽 2건 안내) · 쇼핑 리뷰 0건", "channel": "생활 루틴", "status": "완료" },
+    { "time": "20:00", "title": "스레드 20시 장문 초안 전달 · 20:30 현황판", "channel": "전체", "status": "진행중" },
     { "time": "21:30", "title": "스레드 밤 댓글 · 22:00 체험단 후보", "channel": "전체", "status": "예정" }
   ]
 }
